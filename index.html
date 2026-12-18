@@ -1,544 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Ishan Himalka</title>
-    <meta name="robots" content="noindex, follow" />
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <!-- Favicon -->
-    <link rel="shortcut icon" type="image/x-icon" href="assets/images/logo/logo-modified.ico">
-    <!-- CSS 
-    ============================================ -->
-    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/vendor/slick.css">
-    <link rel="stylesheet" href="assets/css/vendor/slick-theme.css">
-    <link rel="stylesheet" href="assets/css/vendor/aos.css">
-    <link rel="stylesheet" href="assets/css/plugins/feature.css">
-    <!-- Style css -->
-    <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ishan Himalka portfolio</title>
+<meta name="claude:search" content="A one-page developer portfolio for a full-stack engineer. It shows selected projects, work history, skills and contact links. Steel-grey and black design with a red accent and illustrated device mock-ups, like a personal résumé website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272c);--ink:light-dark(#0b0d0f,#eef1f3);--soft:light-dark(#4a535b,#a9b2ba);--red:#e8251a;--line:light-dark(#b9c2ca,#353c43)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
+<body>
 
-<body class="template-color-1 spybody" data-spy="scroll" data-bs-target=".navbar-example2" data-offset="150">
-    <!-- header - developer home -->
-    <!-- Start Header -->
-    <header class="rn-header haeder-default black-logo-version header--fixed header--sticky">
-        <div class="header-wrapper rn-popup-mobile-menu m--0 row align-items-center">
-            <!-- Start Header Left -->
-            <div class="col-lg-2 col-6">
-                <div class="header-left">
-                    <div class="logo">
-                        <!-- <a href="index.html">
-                            <img src="assets/images/logo/logo-modified.png" alt="logo">
-                        </a> -->
-                    </div>
-                </div>
-            </div>
-            <!-- End Header Left -->
-            <!-- Start Header Center -->
-            <div class="col-lg-10 col-6">
-                <div class="header-center">
-                    <nav id="sideNav" class="mainmenu-nav navbar-example2 d-none d-xl-block onepagenav">
-                        <!-- Start Mainmanu Nav -->
-                        <ul class="primary-menu nav nav-pills">
-                            <li class="nav-item current"><a class="nav-link smoth-animation active"
-                                    href="#home">Home</a></li>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Inter Tight",sans-serif;font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;color:var(--soft)}
+nav a:hover{color:var(--ink)}
+</style>
+<nav><div class="wrap"><b>Ishan Himalka</b><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
 
-                            <li class="nav-item"><a class="nav-link smoth-animation" href="#resume">Resume</a></li>
-                        </ul>
-                        <!-- End Mainmanu Nav -->
-                    </nav>
-                    <!-- Start Header Right  -->
-                    <div class="header-right">
-
-                        <div class="hamberger-menu d-block d-xl-none">
-                            <i id="menuBtn" class="feather-menu"></i>
-                        </div>
-
-                        <div class="close-menu d-block">
-                            <span class="closeTrigger">
-                                <i data-feather="x"></i>
-                            </span>
-                        </div>
-                    </div>
-                    <!-- End Header Right  -->
-
-                </div>
-            </div>
-            <!-- End Header Center -->
-        </div>
-    </header>
-    <!-- End Header Area -->
-
-    <!-- Start Popup Mobile Menu  -->
-    <div class="popup-mobile-menu">
-        <div class="inner">
-            <div class="menu-top">
-                <div class="menu-header">
-
-                    <div class="close-button">
-                        <button class="close-menu-activation close"><i data-feather="x"></i></button>
-                    </div>
-                </div>
-            </div>
-            <div class="content">
-                <ul class="primary-menu nav nav-pills onepagenav">
-                    <li class="nav-item current"><a class="nav-link smoth-animation" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link smoth-animation" href="#resume">Resume</a></li>
-                </ul>
-                <!-- social sharea area -->
-                <div class="social-share-style-1 mt--40">
-                    <span class="title">find with me</span>
-                    <ul class="social-share d-flex liststyle">
-                        <li class="linkedin"><a href="https://www.linkedin.com/in/ishan-himalka-7b6678196/"
-                                target="_blank"><i data-feather="linkedin"></i></a>
-                        </li>
-                        <li class="github"><a href="https://github.com/ishanhimalka" target="_blank"><i
-                                    data-feather="github"></i></a>
-                        </li>
-                    </ul>
-                </div>
-                <!-- end -->
-            </div>
-        </div>
+<style>
+.hero{background:var(--panel)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.5vw,56px)}
+.hero p.role{font-size:20px;font-weight:600;margin:14px 0 6px}
+.hero p{color:var(--soft);max-width:60ch;margin:0 0 10px}
+.tag{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;padding:6px 12px;border-radius:6px;margin:6px 0 18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Ishan Himalka</h1>
+    <p class="role">Full-stack engineer · TypeScript · React · Node.js</p>
+    <p>5+ years building and shipping production web and mobile apps, from the UI and APIs to the database and deployment. Based in Madrid.</p>
+    <span class="tag">EU Blue Card eligible · open to relocate to Germany and Denmark</span>
+    <div class="cta">
+      <a class="btn main" href="#contact">Get in touch</a>
+      <a class="btn" href="https://www.linkedin.com/in/ishan-himalka-7b6678196/">LinkedIn</a>
+      <a class="btn" href="https://github.com/ishanhimalka">GitHub</a>
     </div>
-    <!-- End Popup Mobile Menu  -->
+  </div>
+  <svg viewBox="0 0 560 400" role="img" aria-label="A laptop showing the New to Madrid website and a phone showing the Impulse Trade chart">
+    <defs>
+      <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1f3"/></linearGradient>
+      <linearGradient id="ph" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2226"/><stop offset="1" stop-color="#0b0d0f"/></linearGradient>
+    </defs>
+    <ellipse cx="270" cy="372" rx="250" ry="14" fill="#0b0d0f" opacity=".14"/>
+    <rect x="40" y="40" width="390" height="250" rx="14" fill="#0b0d0f"/>
+    <rect x="52" y="52" width="366" height="226" rx="6" fill="url(#scr)"/>
+    <rect x="52" y="52" width="366" height="26" rx="6" fill="#d5dbe0"/>
+    <circle cx="66" cy="65" r="4" fill="#e8251a"/><circle cx="80" cy="65" r="4" fill="#9aa4ad"/><circle cx="94" cy="65" r="4" fill="#9aa4ad"/>
+    <rect x="120" y="59" width="200" height="12" rx="6" fill="#ffffff"/>
+    <text x="130" y="69" font-size="9" fill="#4a535b" font-family="Inter,sans-serif">newtomadrid.es</text>
+    <text x="72" y="112" font-size="22" font-weight="700" fill="#0b0d0f" font-family="Inter Tight,sans-serif">New to Madrid</text>
+    <text x="72" y="132" font-size="10" fill="#4a535b" font-family="Inter,sans-serif">Paperwork, pay, transport, jobs and housing</text>
+    <g font-family="Inter,sans-serif" font-size="9" font-weight="600" fill="#0b0d0f">
+      <rect x="72" y="150" width="104" height="54" rx="6" fill="#d5dbe0"/><text x="82" y="194">Paperwork</text>
+      <rect x="184" y="150" width="104" height="54" rx="6" fill="#d5dbe0"/><text x="194" y="194">Take-home pay</text>
+      <rect x="296" y="150" width="104" height="54" rx="6" fill="#e8251a"/><text x="306" y="194" fill="#fff">Housing</text>
+      <rect x="72" y="212" width="160" height="10" rx="5" fill="#d5dbe0"/>
+      <rect x="72" y="230" width="230" height="10" rx="5" fill="#d5dbe0"/>
+      <rect x="72" y="248" width="120" height="10" rx="5" fill="#d5dbe0"/>
+    </g>
+    <path d="M10 296h450l-24 22H34z" fill="#9aa4ad"/>
+    <rect x="10" y="290" width="450" height="8" rx="3" fill="#c3cbd2"/>
+    <rect x="200" y="290" width="70" height="5" rx="2" fill="#7d8790"/>
+    <rect x="388" y="118" width="150" height="262" rx="22" fill="url(#ph)"/>
+    <rect x="398" y="134" width="130" height="232" rx="12" fill="#16191c"/>
+    <rect x="445" y="124" width="36" height="5" rx="2.5" fill="#353c43"/>
+    <text x="410" y="160" font-size="12" font-weight="700" fill="#ffffff" font-family="Inter Tight,sans-serif">Impulse Trade</text>
+    <text x="410" y="178" font-size="16" font-weight="700" fill="#ffffff" font-family="Inter Tight,sans-serif">+4.2%</text>
+    <polyline points="410,268 424,256 436,262 450,238 464,246 478,222 492,230 506,204 516,210" fill="none" stroke="#e8251a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M410 268 424 256 436 262 450 238 464 246 478 222 492 230 506 204 516 210V290H410z" fill="#e8251a" opacity=".16"/>
+    <g fill="#353c43"><rect x="410" y="300" width="106" height="12" rx="6"/><rect x="410" y="318" width="80" height="12" rx="6"/></g>
+    <rect x="410" y="340" width="106" height="16" rx="8" fill="#e8251a"/>
+    <text x="446" y="351.5" font-size="9" font-weight="600" fill="#fff" font-family="Inter,sans-serif">Trade</text>
+  </svg>
+</div></header>
 
-    <main class="main-page-wrapper">
+<style>
+.sec h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+.sec .lead{color:var(--soft);margin:0 0 28px;max-width:64ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--panel);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:22px}
+.card .who{font-size:14px;font-weight:600;color:var(--red)}
+.card p{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.chips span{font-size:13px;font-weight:500;background:var(--bg);padding:4px 10px;border-radius:20px}
+.card a.go{font-weight:600}
+</style>
+<section class="band sec" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="lead">Production systems I designed and built end to end, from client platforms to live public products.</p>
+  <div class="grid" id="projects"></div>
+</div></section>
 
-        <!-- Start Slider Area -->
-        <div id="home" class="rn-slide-area">
-            <div class="slide slider-style-3">
-                <div class="container">
-                    <div class="row slider-wrapper">
-                        <div class="order-2 order-xl-1 col-lg-12 col-xl-5 mt_lg--50 mt_md--50 mt_sm--50">
-                            <div class="slider-info">
-                                <div class="row">
-                                    <div class="col-xl-12 col-lg-12 col-12">
-                                        <div class="user-info-top">
-                                            <div class="user-info-header">
-                                                <div class="user">
-                                                    <i data-feather="user"></i>
-                                                </div>
-                                                <h2 class="title">
-                                                    Hi, I’m <span>Ishan Himalka</span>
-                                                </h2>
-                                                <p class="disc">Full-stack engineer with 4+ years building and
-                                                    shipping production web and mobile applications, spanning
-                                                    React/Vue frontends, Flutter/React Native apps, and Java/Spring
-                                                    Boot and Node.js backends. Comfortable owning a feature end to
-                                                    end — UI, API, database, and deployment. Currently building a
-                                                    cross-platform trading app and leading CI/CD delivery at LYXUX
-                                                    Global (Madrid). Able to work independently of remote locations
-                                                    or in office environments as needed by the company.</p>
-                                            </div>
-                                            <div class="user-info-footer">
-                                                <div class="info">
-                                                    <i data-feather="phone"></i>
-                                                    <span>+34 603 41 04 64</span>
-                                                </div>
-                                                <div class="info">
-                                                    <i data-feather="mail"></i>
-                                                    <span>ishanhimalkafive@gmail.com</span>
-                                                </div>
-                                                <div class="info">
-                                                    <i data-feather="map-pin"></i>
-                                                    <span>Madrid, Spain</span>
-                                                </div>
-                                                <a class="rn-btn mr--30" href="./cv.pdf" target="_blank"
-                                                    download><span>DOWNLOAD CV</span></a>
+<style>
+.exp{background:var(--panel)}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0}
+.job .when{font-weight:600}
+.job .where{color:var(--soft);font-size:14px}
+.job h3{font-size:20px;margin-bottom:6px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin:4px 0}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:28px}
+.edu div{background:var(--bg);border-radius:10px;padding:16px}
+.edu b{display:block}
+.edu span{color:var(--soft);font-size:14px}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="band sec exp" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">Two companies, two countries, 5+ years of shipping software.</p>
+  <div id="jobs"></div>
+  <div class="edu">
+    <div><b>BSc (Hons) Computer Science (top-up)</b><span>University of Bolton, UK · 2024–2025</span></div>
+    <div><b>Graduate Diploma in Software Engineering</b><span>IJSE, Sri Lanka · 2019–2022</span></div>
+  </div>
+</div></section>
 
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.skills h3{font-size:17px;margin-bottom:10px}
+.langs{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.langs div{border:2px solid var(--ink);border-radius:10px;padding:10px 16px}
+.langs b{margin-right:6px}
+</style>
+<section class="band sec" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="lead">Comfortable across the whole stack, strongest in TypeScript, React and Node.js.</p>
+  <div class="skills" id="skillset"></div>
+  <div class="langs"><div><b>English</b>fluent</div><div><b>Spanish</b>basic</div><div><b>German</b>beginner</div></div>
+</div></section>
 
-                        <div class="order-1 order-xl-2 col-lg-12 col-xl-7">
-                            <div class="background-image-area">
-                                <div class="thumbnail-image">
-                                    <img src="assets/images/image02jpg.jpg" alt="Personal Portfolio">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- End Slider Area -->
+<style>
+footer{background:#0b0d0f;color:#eef1f3}
+footer h2{font-size:clamp(30px,4.5vw,46px)}
+footer p{color:#a9b2ba;max-width:60ch}
+footer .mail{display:inline-block;font-family:"Inter Tight",sans-serif;font-size:clamp(20px,3vw,30px);font-weight:700;color:#fff;text-decoration:none;border-bottom:3px solid var(--red);margin:10px 0 24px;overflow-wrap:anywhere}
+footer .links{display:flex;flex-wrap:wrap;gap:10px}
+footer .btn{border-color:#eef1f3;color:#eef1f3}
+footer small{display:block;margin-top:40px;color:#7d8790}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+  <h2>Let's build something.</h2>
+  <p>Open to full-stack roles in Germany, Denmark or remote across the EU. Email is the fastest way to reach me.</p>
+  <a class="mail" href="mailto:ishnahimalkafive@gmail.com">ishnahimalkafive@gmail.com</a>
+  <div class="links">
+    <a class="btn" href="https://www.linkedin.com/in/ishan-himalka-7b6678196/">LinkedIn</a>
+    <a class="btn" href="https://github.com/ishanhimalka">GitHub</a>
+    <a class="btn" href="https://newtomadrid.es">newtomadrid.es</a>
+  </div>
+  <small>© 2026 Ishan Himalka · Madrid, Spain</small>
+</div></footer>
 
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const projects=[
+  {t:'Impulse Trade',w:'LYXUX Global · client platform',d:'A private, cross-platform trading platform built end to end for a client and used by 100+ investors. I owned the UI, APIs, database design and deployment.',s:['React.js','Node.js','MongoDB']},
+  {t:'New to Madrid',w:'LYXUX Global · live product',d:'A public guide for people relocating to Madrid: residency paperwork in the right order, real take-home pay, transport, news, jobs and housing.',s:['React','TypeScript','Firebase'],u:'https://newtomadrid.es'},
+  {t:'LYXUX Hub',w:'LYXUX Global · internal system',d:'An internal management system used across the group\u2019s companies, including email management, with automated delivery through CI/CD.',s:['React','Node.js','GitHub Actions','Docker']},
+  {t:'Stock management system',w:'Hotcat Technologies · client project',d:'Inventory platform that improved tracking accuracy and cut manual stock-reconciliation time, containerised and deployed on AWS.',s:['Java','Spring Boot','MySQL','AWS EC2']},
+  {t:'Dental clinic management system',w:'Hotcat Technologies · backend lead',d:'Led the backend architecture, with JWT authentication and role-based access control on every REST endpoint.',s:['Spring Boot','JWT','REST','Jira']}
+];
+document.getElementById('projects').innerHTML=projects.map(p=>`<article class="card"><span class="who">${esc(p.w)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.u?`<a class="go" href="${esc(p.u)}">Visit ${esc(p.u.replace('https://',''))}</a>`:''}<div class="chips">${p.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join('');
 
-        <!-- Start Resume Area -->
-        <div class="rn-resume-area rn-section-gap section-separator" id="resume">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="100" data-aos-once="true"
-                            class="section-title text-center">
-                            <span class="subtitle">4+ Years of Experience</span>
-                            <h2 class="title">My Resume</h2>
-                        </div>
-                    </div>
-                </div>
-                <div class="row mt--45">
-                    <div class="col-lg-12">
-                        <ul data-aos="fade-up" data-aos-duration="500" data-aos-delay="100" data-aos-once="true"
-                            class="rn-nav-list nav nav-tabs" id="myTabs" role="tablist">
-                            <li class="nav-item">
-                                <a class="nav-link active" id="experience-tab" data-bs-toggle="tab" href="#experience"
-                                    role="tab" aria-controls="experience" aria-selected="true">experience</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link " id="education-tab" data-bs-toggle="tab" href="#education"
-                                    role="tab" aria-controls="education" aria-selected="false">education</a>
-                            </li>
+const jobs=[
+  {when:'Aug 2024 – present',where:'Madrid, Spain · hybrid',t:'Software Engineer, LYXUX Global',b:['Built Impulse Trade, a private trading platform used by 100+ investors (React.js, Node.js, MongoDB).','Built and launched New to Madrid in React (TypeScript) and Firebase.','Developed LYXUX Hub, the group\u2019s internal management system.','Lead CI/CD delivery with GitHub Actions and Docker.']},
+  {when:'Aug 2021 – Mar 2024',where:'Sri Lanka',t:'Software Engineer, Hotcat Technologies',b:['Built a stock management system for a client in Java/Spring Boot and MySQL.','Optimised MySQL queries and indexing, improving average API response times.','Containerised services with Docker and deployed them on AWS EC2.','Led backend architecture for a dental clinic management system.']},
+  {when:'Feb 2021 – Aug 2021',where:'Sri Lanka',t:'Software Engineer Intern, Hotcat Technologies',b:['Built Vue.js frontend modules for an industrial energy management platform.']}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div><div class="when">${esc(j.when)}</div><div class="where">${esc(j.where)}</div></div><div><h3>${esc(j.t)}</h3><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
 
-                            <li class="nav-item">
-                                <a class="nav-link " id="professional-tab" data-bs-toggle="tab" href="#professional"
-                                    role="tab" aria-controls="professional" aria-selected="false">professional
-                                    Skills</a>
-                            </li>
-                        </ul>
-
-                        <!-- Start Tab Content Wrapper  -->
-                        <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="200" data-aos-once="true"
-                            class="rn-nav-content tab-content" id="myTabContents">
-
-                            <!-- Start Single Tab  -->
-                            <div class="tab-pane fade " id="education" role="tabpanel" aria-labelledby="education-tab">
-                                <div class="personal-experience-inner mt--40">
-                                    <div class="row">
-                                        <!-- Start Skill List Area  -->
-                                        <div class="col-lg-12 col-md-12 col-12">
-                                            <div class="content">
-                                                <span class="subtitle">2019 - 2025</span>
-                                                <h4 class="maintitle">Education Quality</h4>
-                                                <div class="experience-list">
-
-                                                    <!-- Start Single List  -->
-                                                    <div class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="title">
-                                                                <h4>BSc (Hons) Computer Science</h4>
-                                                                <span>The University of Bolton (top-up, part-time,
-                                                                    alongside full-time employment)</span>
-                                                            </div>
-                                                            <div class="date-of-time">
-                                                                <span>2024 - 2025</span>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-
-                                                    <!-- Start Single List  -->
-                                                    <div class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="title">
-                                                                <h4>Graduate Diploma in Software
-                                                                    Engineering</h4>
-                                                                <span>IJSE (Institute of Software Engineering) - Sri
-                                                                    Lanka</span>
-                                                            </div>
-                                                            <div class="date-of-time">
-                                                                <span>2019 - 2022</span>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!-- End Skill List Area  -->
-
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Tab  -->
-
-                            <!-- Start Single Tab  -->
-                            <div class="tab-pane fade " id="professional" role="tabpanel"
-                                aria-labelledby="professional-tab">
-                                <div class="personal-experience-inner mt--40">
-                                    <div class="row ">
-
-                                        <!-- Start Single Progressbar  -->
-                                        <div class="col-lg-12 col-md-12 col-12">
-                                            <div class="progress-wrapper">
-                                                <div class="content">
-                                                    <!-- Start skiull area -->
-                                                    <div class="inner slide">
-                                                        <div class="skill-share-inner pt--20">
-                                                            <ul class="skill-share d-flex liststyle">
-                                                                <li><img width="128" height="128"
-                                                                        src="https://img.icons8.com/color/128/java-coffee-cup-logo--v1.png"
-                                                                        alt="java-coffee-cup-logo--v1" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/javascript--v1.png"
-                                                                        alt="javascript--v1" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/typescript.png"
-                                                                        alt="typescript" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/html-5--v1.png"
-                                                                        alt="html-5--v1" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/css3.png"
-                                                                        alt="css3" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/tailwind_css.png"
-                                                                        alt="tailwind_css" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/react-native.png"
-                                                                        alt="react-native" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/vue-js.png"
-                                                                        alt="vue-js" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/dart.png"
-                                                                        alt="dart" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/flutter.png"
-                                                                        alt="flutter" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/spring-logo.png"
-                                                                        alt="spring-logo" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/nodejs.png"
-                                                                        alt="nodejs" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/python--v1.png"
-                                                                        alt="python--v1" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/mysql-logo.png"
-                                                                        alt="mysql-logo" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/mongodb.png"
-                                                                        alt="mongodb" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/amazon-web-services.png"
-                                                                        alt="amazon-web-services" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/docker.png"
-                                                                        alt="docker" /></li>
-                                                                <li><img width="48" height="48"
-                                                                        src="https://img.icons8.com/color/48/git.png"
-                                                                        alt="git" /></li>
-                                                                        <li><img width="48" height="48" src="https://img.icons8.com/fluency/48/intellij-idea.png" alt="intellij-idea"/>
-                                                                        </li>
-                                                                        <li><img width="48" height="48" src="https://img.icons8.com/color/48/visual-studio-code-2019.png" alt="visual-studio-code-2019"/></li>
-                                                            </ul>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End skiull area -->
-
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!-- End Single Progressbar  -->
-
-
-
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Tab  -->
-
-                            <!-- Start Single Tab  -->
-                            <div class="tab-pane show active fade single-tab-area" id="experience" role="tabpanel"
-                                aria-labelledby="experience-tab">
-                                <div class="personal-experience-inner mt--40">
-                                    <div class="row">
-                                        <!-- Start Skill List Area   -->
-                                        <div class="col-lg-12 col-md-12 col-12 mt_md--60 mt_sm--60">
-                                            <div class="content">
-                                                <span class="subtitle">2021 - Until Now</span>
-                                                <h4 class="maintitle">Software Engineer</h4>
-                                                <div class="experience-list">
-
-                                                    <!-- Start Single List  -->
-                                                    <div class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="heading">
-                                                                <div class="title">
-                                                                    <h4>Software Engineer</h4>
-                                                                    <span>LYXUX Global S.L | Madrid, Spain</span>
-                                                                </div>
-                                                                <div class="date-of-time">
-                                                                    <span>2024 - Present</span>
-                                                                </div>
-                                                            </div>
-                                                            <p class="description">
-                                                                -Impulse Trade: built a cross-platform trading
-                                                                application end to end, developing the Flutter
-                                                                frontend and Python backend with real-time market
-                                                                data feed integration, from architecture through
-                                                                release.<br>
-                                                                -Set up a CI/CD pipeline with GitHub Actions,
-                                                                cutting the build-to-deployment process from a
-                                                                manual multi-step task to a single automated
-                                                                push-to-release flow.<br>
-                                                                -Introduced automated test coverage with PyTest and
-                                                                Cypress across backend and frontend layers, catching
-                                                                regressions before release and reducing post-release
-                                                                bug reports.<br>
-                                                                -Run Scrum ceremonies and manage the team backlog in
-                                                                Jira, coordinating delivery across two-week sprints
-                                                                for a team of 6.<br>
-                                                                -Established a Git-based branching strategy with
-                                                                mandatory PR reviews, keeping the codebase stable
-                                                                across contributors and reducing regressions
-                                                                reaching production.
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-
-                                                    <!-- Start Single List  -->
-                                                    <div class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="heading">
-                                                                <div class="title">
-                                                                    <h4>Software Engineer (Remote)</h4>
-                                                                    <span>Hotcat Technology | Colombo, Sri Lanka →
-                                                                        Madrid, Spain (relocated Mar 2023)</span>
-                                                                </div>
-                                                                <div class="date-of-time">
-                                                                    <span>2022 - 2024</span>
-                                                                </div>
-                                                            </div>
-                                                            <p class="description">
-                                                                -Designed and built a Stock Management System in
-                                                                Java/Spring Boot and MySQL, improving inventory
-                                                                tracking accuracy and cutting manual
-                                                                stock-reconciliation time for the business.<br>
-                                                                -Optimized MySQL queries and indexing strategy
-                                                                across the enterprise account management system,
-                                                                improving average API response times.<br>
-                                                                -Containerized services with Docker and deployed
-                                                                them on AWS EC2, improving deployment consistency
-                                                                and cutting environment-related bugs across
-                                                                dev/staging/prod.<br>
-                                                                -Led backend architecture for the Dental Clinic
-                                                                Management System in Spring Boot, following
-                                                                Agile/Scrum workflows tracked in Jira.<br>
-                                                                -Implemented JWT-based authentication and
-                                                                role-based access control across all RESTful
-                                                                endpoints, closing gaps in endpoint-level
-                                                                authorization.
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-
-                                                    <!-- Start Single List  -->
-                                                    <div class="resume-single-list">
-                                                        <div class="inner">
-                                                            <div class="heading">
-                                                                <div class="title">
-                                                                    <h4>Intern Software Engineer</h4>
-                                                                    <span>Hotcat Technology | Colombo, Sri
-                                                                        Lanka</span>
-                                                                </div>
-                                                                <div class="date-of-time">
-                                                                    <span>2021 - 2022</span>
-                                                                </div>
-                                                            </div>
-                                                            <p class="description">
-                                                                -Built frontend modules in Vue.js for an industrial
-                                                                energy management platform, collaborating in
-                                                                Git-based workflows with senior engineers.<br>
-                                                                -Developed mobile communication features in React
-                                                                Native/Redux, writing unit tests to validate
-                                                                behavior before each release.
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                    <!-- End Single List  -->
-
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!-- End Skill List Area  -->
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Tab  -->
-                        </div>
-                        <ul data-aos="fade-up" data-aos-duration="500" data-aos-delay="100" data-aos-once="true"
-                            class="rn-nav-list nav nav-tabs" id="myTabs" role="tablist">
-                            <li class="nav-item">
-                                <a class="nav-link active" id="experience-tab" data-bs-toggle="tab" href="#experience"
-                                    role="tab" aria-controls="experience" aria-selected="true">experience</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link " id="education-tab" data-bs-toggle="tab" href="#education"
-                                    role="tab" aria-controls="education" aria-selected="false">education</a>
-                            </li>
-
-                            <li class="nav-item">
-                                <a class="nav-link " id="professional-tab" data-bs-toggle="tab" href="#professional"
-                                    role="tab" aria-controls="professional" aria-selected="false">professional
-                                    Skills</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- End Resume Area -->
-
-        <!-- Back to  top Start -->
-        <div class="backto-top">
-            <div>
-                <i data-feather="arrow-up"></i>
-            </div>
-        </div>
-        <!-- Back to top end -->
-
-
-
-    </main>
-
-    <!-- Rn footer area Start -->
-    <div id="footer" class="rn-footer-area footer-style-2 rn-section-gapTop section-separator">
-        <div class="container pb--80 pb_sm--40 plr_sm--20">
-            <div class="row">
-                <div class="col-xl-3 col-12 col-lg-3 col-md-6 col-sm-6 col-12">
-                    <div class="social-icone-wrapper">
-                        <ul class="social-share d-flex liststyle">
-                            <li class="linkedin"><a href="https://www.linkedin.com/in/ishan-himalka-7b6678196/"
-                                    target="_blank"><i data-feather="linkedin"></i></a>
-                            </li>
-                            <li class="github"><a href="https://github.com/ishanhimalka" target="_blank"><i
-                                        data-feather="github"></i></a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="copyright text-center ptb--40 section-separator">
-            <p class="description">© 2026. All rights reserved by Ishan Himalka</a></p>
-        </div>
-    </div>
-    <!-- Rn footer area end -->
-    <!-- JS ============================================ -->
-    <script src="assets/js/vendor/jquery.js"></script>
-    <script src="assets/js/vendor/modernizer.min.js"></script>
-    <script src="assets/js/vendor/feather.min.js"></script>
-    <script src="assets/js/vendor/slick.min.js"></script>
-    <script src="assets/js/vendor/bootstrap.js"></script>
-    <script src="assets/js/vendor/text-type.js"></script>
-    <script src="assets/js/vendor/wow.js"></script>
-    <script src="assets/js/vendor/aos.js"></script>
-    <script src="assets/js/vendor/particles.js"></script>
-    <script src="assets/js/vendor/jquery-one-page-nav.js"></script>
-    <!-- main JS -->
-    <script src="assets/js/main.js"></script>
+const skills=[
+  ['Frontend',['TypeScript','React.js','Redux','Vue.js']],
+  ['Mobile',['React Native','Flutter']],
+  ['Backend',['Node.js','Spring Boot','Java','Python','REST APIs','Microservices']],
+  ['Data and cloud',['MongoDB','MySQL','Firebase','AWS (EC2, S3, Lambda)','Docker','GitHub Actions']]
+];
+document.getElementById('skillset').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span style="background:var(--panel)">${esc(x)}</span>`).join('')}</div></div>`).join('');
+}
+</script>
 </body>
-
 </html>
